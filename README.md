@@ -74,7 +74,7 @@ bin\Release\EarthDemoFourthPet.dll
 ## 安装
 
 1. 退出游戏。
-2. 在游戏根目录安装 MelonLoader v0.7.5 x64（`winhttp.dll` + `MelonLoader/`）。
+2. 在游戏根目录安装 [MelonLoader v0.7.5 x64](https://github.com/LavaGang/MelonLoader/releases/tag/v0.7.5) 或兼容版本（`winhttp.dll` + `MelonLoader/`）。
 3. 启动一次游戏，等待 IL2CPP 代理生成完成。
 4. 把编译产物或 [Release](https://github.com/1561596178/EarthDemoFourthPet/releases/tag/0.81) 中的 `EarthDemoFourthPet.dll` 放到 `<GameDir>/Mods/`。
 5. 启动游戏，MelonLoader 控制台应显示：
